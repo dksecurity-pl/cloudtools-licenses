@@ -1,0 +1,15 @@
+# Parametry interfejsu modułu (niezależne od języka).
+menu:                                   # podmenu modułu w menu głównym CloudTools
+  - {key: menu.overview, page: overview, icon: grid}
+  - {key: menu.repositories, page: repositories, icon: branch}
+links:
+  docs: {pl: "https://example.com/docs/pl", en: "https://example.com/docs/en"}
+defaults:
+  name: "CloudTools"                    # domyślne imię w poleceniu i formularzu „hello”
+unlicensed:                             # co działa bez licencji
+  cli: [status]
+  routes: ["GET /status"]
+  pages: [overview]
+overridable:                            # co organizacja może zmienić w cloudtools.json → ui_overrides
+  - links.docs
+  - messages.module.name

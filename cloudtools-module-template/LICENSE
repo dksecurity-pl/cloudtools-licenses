@@ -1,0 +1,77 @@
+CLOUDTOOLS — END USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 Dawid Komarnicki. All rights reserved.
+
+1. DEFINITIONS
+   "Software" — the CloudTools program, its manager, core library and modules and its documentation, in source or compiled form,
+   including updates. "Output" — files the Software generates in your repositories or systems
+   (repository skeletons, pipeline and workflow files, configuration, reports, manifests, logs).
+   "Licensor" — the copyright holder named above. "You" — the organization identified in the
+   license file or the signed commercial agreement. "License File" — the signed file that enables
+   the Software for your Entra ID tenants, GCP organizations and modules. "Authorized User" — your employee or
+   contractor acting on your behalf.
+
+2. GRANT
+   The Software is proprietary. No right, license or permission, express or implied, is granted
+   except under a separate written agreement signed by the Licensor ("Agreement"). Subject to the
+   Agreement and to timely payment, the Licensor grants You a non-exclusive, non-transferable,
+   non-sublicensable, revocable license for Authorized Users to install and run the Software for
+   Your internal purposes, for the term and scope stated in the License File and the Agreement.
+
+3. RESTRICTIONS
+   You shall not, and shall not permit any third party to:
+   (a) copy the Software except as strictly necessary to run it as licensed, or make it available
+       to anyone outside Your organization;
+   (b) sell, resell, rent, lease, lend, host as a service, sublicense or distribute the Software or
+       any part of it;
+   (c) modify, adapt, translate or create derivative works of the Software;
+   (d) reverse engineer, decompile, disassemble, de-obfuscate, or otherwise attempt to derive source
+       code or the internal logic, except to the extent this restriction is prohibited by applicable
+       law;
+   (e) circumvent, disable, or interfere with the License File check, the revocation check, the
+       expiry, or any other technical protection or metering in the Software;
+   (f) remove, alter or obscure any copyright, trademark, license or watermark notice.
+
+4. OUTPUT
+   Output belongs to You and may be used, modified and kept by the party that generated it, without
+   further restriction and also after the Agreement ends. This clause does not grant any right in
+   the Software itself.
+
+5. LICENSE FILE, VERIFICATION AND REVOCATION
+   The Software verifies a signed License File locally and may periodically retrieve a signed
+   revocation list over HTTPS to confirm the license has not been revoked. You consent to this
+   verification. It transmits only the license identifier and does not send Your repository, cloud
+   or audit data to the Licensor. If the license expires or is revoked, or the verification cannot
+   be satisfied within the configured offline period, the Software may stop operating.
+
+6. TERM AND TERMINATION
+   This license runs for the term in the License File or the Agreement. It terminates automatically
+   if You breach it. On expiry or termination You must stop using the Software and delete all copies.
+   Section 4 (Output) survives.
+
+7. THIRD-PARTY COMPONENTS
+   The Software includes third-party open-source components that remain under their own licenses;
+   those licenses are listed in the accompanying notices and are not affected by this EULA.
+
+8. CONFIDENTIALITY
+   The Software, its structure and its license keys are the Licensor's confidential information.
+   You shall protect them with no less than reasonable care.
+
+9. WARRANTY DISCLAIMER
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT.
+
+10. LIMITATION OF LIABILITY
+    TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR
+    ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+    ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+11. REMEDIES
+    Unauthorized copying, distribution or circumvention causes irreparable harm; the Licensor may
+    seek injunctive relief in addition to any contractual penalties and damages set out in the
+    Agreement.
+
+12. GOVERNING LAW
+    This EULA is governed by the laws of Poland. Licensing inquiries: biuro@dksecurity.pl

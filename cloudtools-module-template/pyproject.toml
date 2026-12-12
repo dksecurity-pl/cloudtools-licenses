@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+# 1) Zmień nazwę paczki, opis i katalog src/cloudtools_example (patrz README: „Nowy moduł w 10 krokach”).
+name = "cloudtools-example"
+dynamic = ["version"]
+description = "CloudTools: moduł przykładowy i szablon nowych modułów / example module and template"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "Dawid Komarnicki" }]
+classifiers = ["License :: Other/Proprietary License", "Private :: Do Not Upload"]
+dependencies = [
+  "cloudtools-core>=1.0,<2",
+  "click>=8.1",
+  "pydantic>=2.6",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+# 2) Rejestracja w CloudTools: nazwa entry pointu = id modułu (kebab-case), wartość = obiekt ModuleSpec.
+[project.entry-points."cloudtools.modules"]
+example = "cloudtools_example.cloudtools_module:spec"
+
+# Własne polecenie modułu do pracy deweloperskiej (u klienta: cloudtools example …).
+[project.scripts]
+cloudtools-example = "cloudtools_example.cli:main"
+
+[tool.hatch.version]
+path = "src/cloudtools_example/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cloudtools_example"]
+
+[tool.uv.sources]
+cloudtools-core = { path = "../cloudtools-core", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
